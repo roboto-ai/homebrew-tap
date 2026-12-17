@@ -14,10 +14,10 @@ cask "roboto-agent" do
     end
   end
 
-  version "0.70.0"
+  version "0.71.0"
   if OS.mac?
-    sha256 arm: "4075967c1dba713a57a8104e4bd1a38f3931df9668ce722db850837c8550c496",
-           intel: "67b428080c043eefe591f5054a99a4b1aae4d879ca2970e1e0b98dd304ed4ecc"
+    sha256 arm: "600db0f215884607a1e2db0ef7c002759f45ecd04b7eab2ef197ecb9bd93fcf2",
+           intel: "be1cb4b4ef5c0ed25f8817c7a3dc7c181c755f3c4fbd728304454a4281b3a42c"
   else
     # Casks not supported on Linux: https://github.com/Linuxbrew/brew/issues/742
     # sha256 arm: "...",
