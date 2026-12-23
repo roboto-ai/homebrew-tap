@@ -13,10 +13,10 @@ cask "roboto" do
     end
   end
 
-  version "0.73.0"
+  version "0.73.1"
   if OS.mac?
-    sha256 arm: "7927d296a3ed8eb46a5b0d26d01119a24a6b16fed4599c0257804c54ffb4717a",
-           intel: "a6250283146063e0982d0d73122e2e4c474d7fb5ec896176392ecedbaa834e68"
+    sha256 arm: "66fc2e5e50fad2f2b3e6cb5260c0de36af3ca9a685a0037cd259b05980784ed1",
+           intel: "5e84406675be1fa102aa87b215564ae647e267a718f7673fb6e117b884498ac0"
   else
     # Casks not supported on Linux: https://github.com/Linuxbrew/brew/issues/742
     # sha256 arm: "...",
